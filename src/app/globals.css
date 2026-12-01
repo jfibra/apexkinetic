@@ -3,10 +3,10 @@
 :root {
   --apex-bg: #f7f6f2;
   --apex-sand: #ebe8e0;
-  --apex-ink: #2b2622;
-  --apex-taupe: #7d7165;
+  --apex-ink: #37342f;
+  --apex-muted: #6a655c;
   --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-sans: "Nunito Sans", sans-serif;
 }
 
 html {
@@ -15,11 +15,17 @@ html {
 
 body {
   background-color: var(--apex-bg);
-  color: var(--apex-ink);
+  color: var(--apex-muted);
   font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.7;
   overflow-x: hidden;
 }
 
+h1,
+h2,
+h3,
+h4,
 .font-athletic {
   font-family: var(--font-serif);
 }
